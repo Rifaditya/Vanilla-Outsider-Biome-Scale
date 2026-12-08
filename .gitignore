@@ -60,8 +60,10 @@ releases/
 # Build Logs
 build_log.txt
 build_log_utf8.txt
-*log*
 
 # Marketing & Hype (Local Only)
 Doc/Marketing/
 
+Archive/
+Archive Jar of all versions/
+*.jar
