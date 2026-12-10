@@ -64,5 +64,5 @@
 ## ⚖️ 著作権およびライセンス
 
 * **リードアーキテクト＆開発者**: **Dasik (Rifaditya)**
-* **ライセンス**: **GNU General Public License v3.0 (GPLv3)**
+* **ライセンス**: [Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/license.html)
 * **プロジェクトリポジトリ**: [Vanilla-Outsider-Biome-Scale](https://github.com/Rifaditya/Vanilla-Outsider-Biome-Scale)

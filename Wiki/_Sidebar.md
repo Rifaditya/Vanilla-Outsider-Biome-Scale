@@ -190,4 +190,4 @@
 ---
 
 *Authored by **Dasik (Rifaditya)***  
-*Licensed under **GNU GPLv3***
+*Licensed under **DSRL v1.0***

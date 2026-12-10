@@ -64,5 +64,5 @@ El mod resuelve el problema de la "ensalada de frutas" de biomas (donde sabanas,
 ## ⚖️ Atribución y Licencia
 
 * **Arquitecto Principal y Autor**: **Dasik (Rifaditya)**
-* **Licencia**: **GNU General Public License v3.0 (GPLv3)**
+* **Licencia**: [Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/license.html)
 * **Repositorio**: [Vanilla-Outsider-Biome-Scale](https://github.com/Rifaditya/Vanilla-Outsider-Biome-Scale)
