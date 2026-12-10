@@ -1,73 +1,133 @@
-                    GNU GENERAL PUBLIC LICENSE
-                       Version 3, 29 June 2007
+Dasik Source-on-Request License (DSRL v1.0)
+Copyright (C) 2026 Dasik (Rifaditya)
 
- Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>
- Everyone is permitted to copy and distribute verbatim copies
- of this license document, but changing it is not allowed.
+Official URLs:
+- Canonical License (GitHub Pages): https://rifaditya.github.io/DSRL/
+- Studio Portal Mirror: https://dasik-mc-studio.pages.dev/license
 
-                            Preamble
+This license governs the software, mod archives, assets, and source code
+("the Work") published by Dasik (Rifaditya) ("the Author") under the
+Dasik Source-on-Request License v1.0 (DSRL v1.0).
 
-  The GNU General Public License is a free, copyleft license for
-software and other kinds of works.
+1. PERMISSIONS
 
-  The licenses for most software and other practical works are designed
-to take away your freedom to share and change the works.  By contrast,
-the GNU General Public License is intended to guarantee your freedom to
-share and change all versions of a program--to make sure it remains free
-software for all its users.  We, the Free Software Foundation, use the
-GNU General Public License for most of our software; it applies also to
-any other work released this way by its authors.  You can apply it to
-your programs, too.
+Subject to strict compliance with all terms of this license (including
+Sections 2, 3, and 5), anyone is granted a worldwide, royalty-free,
+non-exclusive license to:
 
-  When we speak of free software, we are referring to freedom, not
-price.  Our General Public Licenses are designed to make sure that you
-have the freedom to distribute copies of free software (and charge for
-them if you wish), that you receive source code or can get it if you
-want it, that you can change the software or use pieces of it in new
-free programs, and that you know you can do these things.
+- Download & Play: Download and use the Work for personal or multiplayer
+  gameplay.
+- Servers (Public, Private & Paywalled/Monetized): Run unmodified public
+  release builds of the Work on any public, private, subscriber-only,
+  or monetized Minecraft server (including paywalled Patreon/Twitch SMPs)
+  that complies with the Minecraft EULA.
+- Official Platform Modpacks (Modrinth & CurseForge): Include the Work in
+  free or platform-monetized modpacks hosted on Modrinth or CurseForge
+  ONLY via official platform project references pointing to the Author's
+  official release (no bundling the Work's .jar as an untracked custom
+  override file to bypass official platform distribution).
+- Private & Server Modpacks: Bundle unmodified public release .jar files
+  in private or server-connection modpacks (including packs provided to
+  members of a paywalled or subscriber-only server so they can join the
+  server), provided you credit Dasik (Rifaditya), link to the Author's
+  official listing, and do not redistribute, resell, or paywall the
+  Work itself as a standalone download or standalone paid bundle.
+- Videos, Streams & Content: Record, stream, review, and monetize gameplay
+  videos, showcases, or tutorials featuring the Work.
+- Substantial Forks, Ports & Derivatives: Inspect, modify, fork, port (to
+  unsupported Minecraft versions or mod loaders), and distribute modified
+  versions ("Derivatives"), including commercial Derivatives, ONLY if the
+  Derivative contains substantial, non-trivial functional modifications or
+  a genuine technical port AND satisfies every condition in Sections 2 and 3.
 
-  To protect your rights, we need to prevent others from denying you
-these rights or asking you to surrender the rights.  Therefore, you have
-certain responsibilities if you distribute copies of the software, or if
-you modify it: responsibilities to respect the freedom of others.
+2. PROHIBITIONS (NO RE-UPLOADS, CLONES, OR IMPERSONATION)
 
-  For example, if you distribute copies of such a program, whether
-gratis or for a fee, you must pass on to the recipients the same
-freedoms that you received.  You must make sure that they, too, receive
-or can get the source code.  And you must show them these terms so they
-know their rights.
+- No Unauthorized Re-uploads or Mirrors: You MUST NOT re-upload, mirror,
+  re-host, or redistribute unmodified builds of the Work (whether free or
+  monetized via ads, paywalls, or third-party download portals). Official
+  binaries of the Work may only be obtained from the Author's official
+  Modrinth, CurseForge, Ko-fi, or official GitHub Releases pages.
+- No Zero-Change or Trivial Clones: Cosmetic rebrands, mod-ID or package
+  renames, icon swaps, comment edits, or trivial configuration tweaks do
+  NOT qualify as a valid Derivative and are strictly forbidden.
+- Distinct Identity Required & No Impersonation: Any valid Derivative must
+  use a clearly distinct project name, mod ID, and icon, and MUST NOT use
+  "VO:", "IG:", "DG:", "Dasik", or similar branding in a way that implies
+  official authorship or endorsement by Dasik (Rifaditya).
 
-  Developers that use the GNU GPL protect your rights with two steps:
-(1) assert copyright on the software, and (2) offer you this License
-giving you legal permission to copy, distribute and/or modify it.
+3. COPYLEFT, BUNDLING & ATTRIBUTION CONDITIONS (FOR DERIVATIVES)
 
-  For the developers' and authors' protection, the GPL clearly explains
-that there is no warranty for this free software.  For both users' and
-authors' sake, the GPL requires that modified versions be marked as
-changed, so that their problems will not be attributed erroneously to
-authors of previous versions.
+If you create, publish, or distribute a valid Derivative:
 
-  Some devices are designed to deny users access to install or run
-modified versions of the software inside them, although the manufacturer
-can do so.  This is fundamentally incompatible with the aim of
-protecting users' freedom to change the software.  The systematic
-pattern of such abuse occurs in the area of products for individuals to
-use, which is precisely where it is most unacceptable.  Therefore, we
-have designed this version of the GPL to prohibit the practice for those
-products.  If such problems arise substantially in other domains, we
-stand ready to extend this provision to those domains in future versions
-of the GPL, as needed to protect the freedom of users.
+1. Credit & Notices: You must prominently credit Dasik (Rifaditya) as the
+   original author, preserve this copyright notice, and include a copy of
+   or link to DSRL v1.0 (https://rifaditya.github.io/DSRL/).
+2. State Changes: You must clearly document and mark all substantial
+   modifications made to the original Work.
+3. Share-Alike (Copyleft): Any Derivative or combined work based on this
+   Work must be licensed and distributed in full under DSRL v1.0. You may
+   not relicense the Work or Derivatives under closed-source or
+   incompatible terms.
+4. Derivative Source Availability (7-Day Rule): The Section 4
+   listing-link exception applies to the Author ONLY. Any party distributing
+   a Derivative binary or .jar must either provide a direct public source
+   code link alongside every distribution post OR fulfill any valid source
+   code request in full within seven (7) calendar days.
+5. No Additional Restrictions: You may not apply DRM, closed-source
+   wrappers, anti-decompilation obfuscation, or extra legal terms to any
+   Derivative that restrict rights granted under DSRL v1.0.
+6. Shading & Jar-in-Jar Bundling: Shading, embedding, copying classes/assets
+   from, or Jar-in-Jar bundling (e.g., Fabric Loom `include`) the Work
+   inside another mod creates a combined work subject to all DSRL v1.0
+   copyleft conditions. Declaring the Work solely as an external runtime
+   dependency in `fabric.mod.json` or `mods.toml` does NOT trigger copyleft
+   on your independent mod.
 
-  Finally, every program is threatened constantly by software patents.
-States should not allow patents to restrict development and use of
-software on general-purpose computers, but in those that do, we wish to
-avoid the special danger that patents applied to a free program could
-make it effectively proprietary.  To prevent this, the GPL assures that
-patents cannot be used to render the program non-free.
+4. AUTHOR SOURCE CODE AVAILABILITY (SOURCE-ON-REQUEST — AUTHOR-ONLY)
 
-  The precise terms and conditions for copying, distribution and
-modification follow.
+- Maintained by Author, Provided on Direct Request: The source code for
+  Works under DSRL v1.0 is maintained by the Author and provided directly
+  upon valid request. The Author is not required to host every repository
+  publicly in advance or post a direct source link on every storefront
+  listing or release post.
+- Direct Request Channels: Anyone wishing to inspect the source code for a
+  Work under DSRL v1.0 may request it directly from the Author via:
+  - Discord: https://discord.gg/EV99bgAFqb
+  - Email: dasikigaijinn.dev@gmail.com
+- Reasonable Delivery: Valid direct requests for source access will be
+  fulfilled by the Author within a reasonable timeframe.
 
-                       TERMS AND CONDITIONS
+5. EARLY-ACCESS & SUPPORTER BUILDS
 
-[Full GPLv3 text would continue here]
+- No Public Sharing or Leaking of Precompiled Early-Access JARs:
+  Precompiled early-access, beta, or supporter-exclusive .jar files (such
+  as Ko-fi early-access builds) may be shared privately with close friends
+  or used on a private friend-group server for playing together, but MUST NOT
+  be publicly shared, leaked, mirrored, re-uploaded, or mass-distributed
+  anywhere (including public Discord servers, websites, forums, or
+  third-party download portals).
+- Self-Compilation Rule (Private Use Only): Anyone who obtains source code
+  for an early-access or pre-release version via Section 4 may compile a
+  .jar for personal use or private play with friends, but MUST NOT publicly
+  distribute self-compiled early-access .jar files or publish early-access
+  forks/Derivatives before the Author publicly releases that version.
+
+6. AUTOMATIC TERMINATION
+
+Breaching any term or prohibition of DSRL v1.0 immediately and
+automatically terminates all rights and permissions granted to you under
+this license. You must immediately cease all use, hosting, and
+distribution of the Work and any non-compliant Derivatives. Reinstatement
+requires explicit written permission from the Author after full
+remediation and verified removal of all infringing material.
+
+7. WARRANTY DISCLAIMER & LIMITATION OF LIABILITY
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+
+IN NO EVENT SHALL THE AUTHOR OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+DAMAGES, WORLD CORRUPTION, DATA LOSS, OR OTHER LIABILITY, WHETHER IN AN
+ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN
+CONNECTION WITH THE WORK OR THE USE OR OTHER DEALINGS IN THE WORK.
