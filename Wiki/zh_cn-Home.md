@@ -61,8 +61,8 @@
 
 ---
 
-## ⚖️ 署名与开源协议
+## ⚖️ 署名与授权协议
 
 * **主创架构师与作者**：**Dasik (Rifaditya)**
-* **开源协议**：[Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/license.html)
+* **授权协议**：[Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/license.html)
 * **代码仓库**：[Vanilla-Outsider-Biome-Scale](https://github.com/Rifaditya/Vanilla-Outsider-Biome-Scale)
