@@ -11,7 +11,7 @@
         "homepage": "https://github.com/Dasik/Vanilla-Outsider-Biome-Scale",
         "sources": "https://github.com/Dasik/Vanilla-Outsider-Biome-Scale"
     },
-    "license": "GPL-3.0-or-later",
+    "license": "DSRL-1.0",
     "icon": "assets/biomescale/icon.png",
     "environment": "*",
     "entrypoints": {
@@ -31,5 +31,11 @@
         "java": ">=25",
         "fabric-api": "*",
         "dasik-library": "*"
+    },
+    "custom": {
+        "modrinth": {
+            "projectId": "vanilla-outsider-biome-scale",
+            "slug": "vanilla-outsider-biome-scale"
+        }
     }
 }
