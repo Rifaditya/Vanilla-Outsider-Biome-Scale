@@ -64,5 +64,5 @@ Mod ini menuntaskan masalah "salad buah" bioma Minecraft yang terkenal—di mana
 ## ⚖️ Atribusi & Lisensi
 
 * **Arsitek Utama & Penulis**: **Dasik (Rifaditya)**
-* **Lisensi**: **GNU General Public License v3.0 (GPLv3)**
+* **Lisensi**: [Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/license.html)
 * **Repositori Proyek**: [Vanilla-Outsider-Biome-Scale](https://github.com/Rifaditya/Vanilla-Outsider-Biome-Scale)

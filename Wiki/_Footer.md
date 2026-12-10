@@ -4,7 +4,7 @@
 <div align="center">
 
 **Vanilla Outsider: Biome Scale** &copy; 2026 **Dasik (Rifaditya)**.  
-Released as open-source software under the terms of the **[GNU General Public License v3.0 (GPLv3)](https://www.gnu.org/licenses/gpl-3.0.html)**.
+Released as open-source software under the terms of the **[Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/license.html)**.
 
 [GitHub Repository](https://github.com/Rifaditya/Vanilla-Outsider-Biome-Scale) &bull; [Issue Tracker](https://github.com/Rifaditya/Vanilla-Outsider-Biome-Scale/issues) &bull; [Ko-fi Support](https://ko-fi.com/dasikigaijin)
 

@@ -64,5 +64,5 @@ Die Mod behebt das bekannte „Obstsalat-Problem“ – bei dem Savanne, Ödland
 ## ⚖️ Attribution & Lizenz
 
 * **Leitender Architekt & Autor**: **Dasik (Rifaditya)**
-* **Lizenz**: **GNU General Public License v3.0 (GPLv3)**
+* **Lizenz**: [Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/license.html)
 * **Projekt-Repository**: [Vanilla-Outsider-Biome-Scale](https://github.com/Rifaditya/Vanilla-Outsider-Biome-Scale)

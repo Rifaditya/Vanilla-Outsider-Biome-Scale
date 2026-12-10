@@ -8,7 +8,7 @@
     <a href="https://modrinth.com/mod/fabric-api"><img src="https://img.shields.io/badge/Requires-Fabric_API-blue?style=for-the-badge&logo=fabric" alt="Requires Fabric API"></a>
     <a href="https://discord.gg/EV99bgAFqb" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Discord-Join_Community-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join Discord"></a>
     <img src="https://img.shields.io/badge/Language-Java-orange?style=for-the-badge&logo=java" alt="Java">
-    <img src="https://img.shields.io/badge/License-GPLv3-green?style=for-the-badge" alt="License">
+    <a href="https://rifaditya.github.io/DSRL/license.html"><img src="https://img.shields.io/badge/License-DSRL%20v1.0-blue?style=for-the-badge" alt="License DSRL v1.0"></a>
     <img src="https://img.shields.io/badge/Minecraft-26.+-brightgreen?style=for-the-badge" alt="Minecraft 26.+">
 </p>
 
@@ -54,7 +54,6 @@ Scale is dynamic! Use the `Global Biome Scale Modifier` game rule to adjust the 
 
 <blockquote><p><strong>🇮🇩 Indonesian Users:</strong> SocioBuzz and Saweria support local payment methods (Gopay, OVO, Dana, etc.) if you want to support me without using PayPal/Ko-fi!</p></blockquote>
 
-<blockquote><p><strong>Dedicated Server Hosting Partner:</strong><br>Looking for a high-performance server to host your community or play with friends? Check out <strong>BisectHosting</strong> for 1-click modpack installations, automated backups, and 24/7 dedicated customer support. Use promo code <strong><code>Dasik</code></strong> for 25% off your first month!</p></blockquote>
 
 <h3>💬 Join the Community &amp; Get Support</h3>
 <p>Looking for help, want to test early beta builds, or vote on upcoming features? Join our official Discord community!</p>
@@ -90,7 +89,7 @@ Scale is dynamic! Use the `Global Biome Scale Modifier` game rule to adjust the 
     </tr>
     <tr>
       <td><strong>License</strong></td>
-      <td><a href="https://www.gnu.org/licenses/gpl-3.0.html">GNU General Public License v3.0 (GPLv3)</a></td>
+      <td><a href="https://rifaditya.github.io/DSRL/license.html">Dasik Source-on-Request License (DSRL v1.0)</a></td>
     </tr>
     <tr>
       <td><strong>Source Code</strong></td>
@@ -111,7 +110,7 @@ Scale is dynamic! Use the `Global Biome Scale Modifier` game rule to adjust the 
   <p><strong>📦 Modpack Permissions &amp; Distribution:</strong><br>
   You are fully welcome to include this mod in any modpack on any platform! However, the mod file must be downloaded directly through official distribution channels (<strong>CurseForge</strong> or <strong>Modrinth</strong>). Re-uploading, mirroring, or redistributing the original mod JAR to third-party mirror sites, scraper portals, or unauthorized launchers is strictly prohibited.</p>
   <p><strong>⚖️ License &amp; Fork Guidelines (No Zero-Change Re-uploads):</strong><br>
-  This project is open-source under the <strong>GNU GPLv3</strong>. You are fully encouraged to inspect the code, learn from it, and fork the repository to create genuine modifications, substantial feature expansions, or community ports&mdash;provided your project remains open-source under GPLv3 with proper attribution.<br>
+  This project is licensed under the <a href="https://rifaditya.github.io/DSRL/license.html"><strong>Dasik Source-on-Request License (DSRL v1.0)</strong></a> (Copyleft, Source-on-Request). You are welcome to request source access, inspect it, and create genuine modifications, substantial feature expansions, or community ports&mdash;provided your derivative remains under DSRL v1.0 with proper attribution and source availability.<br>
   <strong>However, straight 1:1 re-uploads, clone forks with no meaningful functional changes, or re-publishing identical builds under different project names (e.g. to farm downloads or rewards) are strictly forbidden.</strong></p>
 </blockquote>
 

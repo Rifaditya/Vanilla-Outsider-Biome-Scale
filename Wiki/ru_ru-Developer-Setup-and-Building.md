@@ -38,7 +38,7 @@ Vanilla-Outsider-Biome-Scale/
 │       ├── build.gradle              # Snapshot toolchain config
 │       └── src/main/java/            # 26.3 parity sources
 ├── Wiki/                             # Central Multi-Version GitHub Wiki pages
-├── LICENSE                           # GNU General Public License v3.0
+├── LICENSE                           # Dasik Source-on-Request License (DSRL v1.0)
 └── MASTER_RELEASE_QUEUE.md           # Ground-truth multi-version tracking
 ```
 
