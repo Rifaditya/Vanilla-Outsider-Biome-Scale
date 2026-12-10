@@ -64,5 +64,5 @@
 ## ⚖️ 署名與開源授權
 
 * **主創架構師與作者**：**Dasik (Rifaditya)**
-* **開源授權**：**GNU 通用公共授權條款 v3.0 (GPLv3)**
+* **開源授權**：[Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/license.html)
 * **程式碼倉庫**：[Vanilla-Outsider-Biome-Scale](https://github.com/Rifaditya/Vanilla-Outsider-Biome-Scale)
